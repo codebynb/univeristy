@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University of Sindh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+.name{
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 40px 20px;
+    border-radius: 0;
+}
+.name h1, .name h2, .name h3 {
+    margin: 10px 0;
+}
+.home img{
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+}
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: 0;
+}
+.nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: none;
+}
+.nav li{
+    margin: 0;
+}
+.nav li a{
+    text-decoration: none;
+    color: #007bff;
+    padding: 15px 20px;
+    display: block;
+    transition: 0.3s;
+    font-weight: 500;
+}
+.nav li a:hover {
+    background-color: #007bff;
+    color: white;
+}
+h1 {
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 5px;
+}
+#about, #academic, #campus, #admin, #grading, #contact {
+    background: white;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 1200px;
+}
+.about-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.about-item img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+.about-item p {
+    flex: 1;
+    text-align: justify;
+    line-height: 1.6;
+}
+#contact {
+    text-align: center;
+}
+#contact h2 {
+    margin-bottom: 20px;
+}
+#contact p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+#contact p:hover {
+    color: #007bff;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+    .nav ul {
+        flex-direction: column;
+    }
+    .about-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-item img {
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    #about, #academic, #campus, #admin, #grading, #contact {
+        margin: 10px;
+        padding: 20px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="name">
+    <h1>University of Sindh, Jamshoro</h1>
+    <h2>Academic Excellence since 1947</h2>
+    <h3>Empowering leaders, researchers, and professionals</h3>
+    </div>
+    <div class="nav">
+        <nav>
+            <ul>
+                <li><a href="#academic">Programs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#campus">Campus</a></li>
+                <li><a href="#admin">Administration</a></li>
+                <li><a href="#grading">Grading</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            
+
+        </nav>
+    </div>
+    <h1 style="background-color: #0056b3; text-align: center;">Welcome to University of Sindh</h1>
+    <div class="home">
+           <img src="https://images.unsplash.com/photo-1516069677018-378a5f1df9b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80" alt="University Campus Building">
+           
+    </div>
+    <div id="about">
+        <div class="about-item">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="University Building">
+            <p>University of Sindh (UoS) is a public research university founded in 1947. We offer a broad academic portfolio including Arts, Science, Commerce, Law, Education, Engineering, and Computer Science, serving over 40,000 students.</p>
+        </div>
+        <div class="about-item">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Students on campus">
+            <p>Our mission is to promote innovation, knowledge creation, and community-focused education, enabling graduates to contribute positively to Pakistan and global society.</p>
+        </div>
+        <div class="about-item">
+            <img src="https://images.unsplash.com/photo-1489757508750-1e7e6d4ff0a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Research students">
+            <p>We are committed to inclusive development, strong research culture, and high-impact faculty partnerships across research institutes and industries.</p>
+        </div>
+    </div>
+    <div id="academic">
+        <h2>Academic Programs</h2>
+        <p>UoS delivers undergraduate, postgraduate, and doctoral degrees with a focus on research-driven instruction. Key programs include Science, Commerce, Arts, Law, Education, Computer Science, and Engineering.</p>
+        <ul>
+            <li>B.Sc., M.Sc., Ph.D. in Natural and Social Sciences</li>
+            <li>BBA, MBA, BS, MS in Business and Commerce</li>
+            <li>LLB, LLM and criminal justice programs</li>
+            <li>BE/BSc in Civil, Mechanical, and Computer Engineering</li>
+        </ul>
+    </div>
+    <div id="campus">
+        <h2>Campus Life</h2>
+        <p>The campus offers well-equipped laboratories, modern libraries, digital classrooms, student clubs, sports teams, and community outreach programs.</p>
+        <p>New students enjoy orientation week, cultural festivals, and career fairs to launch professional networks.</p>
+    </div>
+    <div id="admin">
+        <h2>Administration</h2>
+        <p>Our dedicated administration team ensures smooth operations and supports the academic mission of the university. Learn about our leadership, policies, and administrative services.</p>
+    </div>
+    <div id="grading">
+        <h2>Grading Policy</h2>
+        <p>The University of Sindh follows a transparent grading system based on continuous assessment and final examinations. Details on grading scales, GPA calculation, and academic standards are available here.</p>
+    </div>
+    <div id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: codebynb@gmail.com</p>
+        <p>Phone: 123-456-7890</p>
+        <p>Address: University of Sindh, Jamshoro, Pakistan</p>
+    </div>
+    <footer style="text-align: center; padding: 20px; background: #007bff; color: white; margin-top: 40px;">
+        © 2026 University of Sindh. All rights reserved.
+    </footer>
+</body>
+</html>
